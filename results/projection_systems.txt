@@ -1,0 +1,344 @@
+Volume-transmission timescales (P6.1)
+========================================================================
+
+Mean dopamine release-site spacing: 2.13 um [Dreyer2010], 2.92 um [Ozcete2024] (1.38-fold apart)
+Diffusion over that spacing at D* = 322 um^2/s: 2.3 ms
+Diffusion across a 1 mm region at the same D*: 518 s (so a region is NOT diffusively mixed; see the module docstring)
+
+transmitter       clearance tau  circuit tau      ratio
+acetylcholine        0.05771 s        90 s       1560
+dopamine             0.05161 s        90 s       1744
+histamine              2.125 s        90 s         42
+noradrenaline          1.962 s        90 s         46
+serotonin              2.125 s        90 s         42
+
+ILLUSTRATIVE clearance rates: acetylcholine, histamine
+
+Source nuclei
+------------------------------------------------------------------------
+VTA    Ventral tegmental area                 dopamine       tonic (pacemaker) 0.2-10 Hz, bursts >10 Hz [Ozcete2024]; [Dreyer2010] models tonic activity as Poisson spikes at 4 Hz
+SNc    Substantia nigra, compact part         dopamine       tonic (pacemaker) 0.2-10 Hz, bursts >10 Hz [Ozcete2024]; [Dreyer2010] models tonic activity as Poisson spikes at 4 Hz
+DR     Dorsal nucleus raphe                   serotonin      tonic 0.03-3 Hz, bursts up to 17 Hz [Ozcete2024]
+CS     Superior central nucleus raphe (median raphe) serotonin      tonic 0.03-3 Hz, bursts up to 17 Hz [Ozcete2024]
+LC     Locus ceruleus                         noradrenaline  tonic 0.1-5.0 Hz, 0.88 +/- 0.23 Hz at quiet rest, awake rat [Devilbiss2011]
+NDB    Diagonal band nucleus (basal forebrain) acetylcholine  no reachable Hz value; identified cholinergic basal forebrain cells burst at maximal rates in active waking and paradoxical sleep [Lee2005]. SEARCHED AND EMPTY, see the module docstring
+PPN    Pedunculopontine nucleus               acetylcholine  no reachable Hz value; identified cholinergic basal forebrain cells burst at maximal rates in active waking and paradoxical sleep [Lee2005]. SEARCHED AND EMPTY, see the module docstring
+LDT    Laterodorsal tegmental nucleus         acetylcholine  no reachable Hz value; identified cholinergic basal forebrain cells burst at maximal rates in active waking and paradoxical sleep [Lee2005]. SEARCHED AND EMPTY, see the module docstring
+TM     Tuberomammillary nucleus               histamine      slow (<10 Hz) tonic irregular firing in waking, silent in slow-wave and paradoxical sleep; MOUSE [Takahashi2006]
+
+========================================================================
+
+
+Citations
+------------------------------------------------------------------------
+[Abercrombie1988] Abercrombie ED, Keller RW Jr, Zigmond MJ. Characterization of hippocampal norepinephrine release as measured by microdialysis perfusion: pharmacological and behavioral studies. Neuroscience 1988;27:897-904, PMID:3252176. Freely-moving rat hippocampus: 'Correcting for recovery (21%), the concentration of norepinephrine in the extracellular fluid of hippocampus under resting conditions was estimated to be approximately 14 nM'. The cross-check on [PanLai1995], 8.8-fold above it. Its closing sentence is also the clearest statement of this phase's own premise: 'this suggests that nerve terminal density is an important factor in determining the concentration of catecholamines in the extracellular fluid'.
+
+[AllenCCF] Allen Mouse Brain Common Coordinate Framework structure graph 1, the ontology already vendored at data/connectome/. Every source nucleus below is named by its CCF acronym and id so that P6.3 can look up its connectivity row without a second naming convention.
+
+[Bosse2011] Bosse KE et al. J Neurochem 2011;120:385-395, PMC3385875. Mouse basal extracellular dopamine by zero net flux, 5.0 +/- 0.2 nM.
+
+[Cumming1991] Cumming P, Damsma G, Fibiger HC, Vincent SR. Characterization of extracellular histamine in the striatum and bed nucleus of the stria terminalis of the rat: an in vivo microdialysis study. J Neurochem 1991;56:1797-1803. Half-lives of 32 min and 7.7 h for the decline after synthesis inhibition (NOT a clearance rate; see the module docstring), and the tetrodotoxin/calcium caveat.
+
+[DeBundel2008] De Bundel D, Sarre S, Van Eeckhaut A, Smolders I, Michotte Y. Critical evaluation of acetylcholine determination in rat brain microdialysates using ion-pair liquid chromatography with amperometric detection. Sensors 2008;8:5171-5185, PMC3705495. 'The concentration of acetylcholine in 30 uL microdialysates obtained under basal conditions from the hippocampus of freely moving rats was 0.40 +/- 0.12 nM (mean +/- SD, n = 30)', with the authors' own estimate that 'the in vivo recovery for acetylcholine in microdialysis samples was approximately 10%'. The independent check on [Vinson1997], 4.6-fold below it.
+
+[Devilbiss2011] Devilbiss DM, Waterhouse BD. Phasic and tonic patterns of locus coeruleus output differentially modulate sensory network function in the awake rat. J Neurophysiol 2011;105:69-87, PMC3023368. 'Tonic activity is exemplified by stochastic discharge across a range of relatively slow rates (0.1-5.0 Hz)'; the authors' own units 'averaged 0.88 +/- 0.23 (SE) Hz under control, quiet resting conditions'.
+
+[Dreyer2010] Dreyer JK, Herrik KF, Berg RW, Hounsgaard JD. Influence of phasic and tonic dopamine release on receptor activation. J Neurosci 2010;30:14273-14283. Computational model of striatal dopamine volume transmission with no free parameters; Table 1 supplies the release-site density, the effective diffusion constant and the extracellular volume fraction used here.
+
+[Ihalainen1999] Ihalainen JA, Riekkinen P Jr, Feenstra MG. Comparison of dopamine and noradrenaline release in mouse prefrontal cortex, striatum and hippocampus using microdialysis. Neurosci Lett 1999;277:71-74. MOUSE, dialysate rather than recovery-corrected: 'Basal release of NA was similar in these areas, but DA in striatum was 13-30 times higher than in other areas'. Consumed by no equation; it is the regional ORDERING that P6.3's density map has to reproduce.
+
+[Itoh1991] Itoh Y, Oishi R, Nishibori M, Saeki K. Characterization of histamine release from the rat hypothalamus as measured by in vivo microdialysis. J Neurochem 1991;56:769-774. Anaesthetized rat, medial hypothalamus: 'The basal HA output was almost constant ... the mean value being 7.1 pg/30 min'; 'extracellular HA concentration was assumed to be 7.8 nM, by a calculation from in vitro recovery through the dialysis membrane'. Potassium-evoked release was calcium-dependent (+170%).
+
+[JohnJones2007] John CE, Jones SR. Voltammetric characterization of the effect of monoamine uptake inhibitors and releasers on dopamine and serotonin uptake in mouse caudate-putamen and substantia nigra slices. Neuropharmacology 2007;52:1596-1605, PMC2041899. C57BL/6 mouse, the source of this codebase's dopamine and serotonin Km and Vmax.
+
+[Lee2005] Lee MG, Hassani OK, Alonso A, Jones BE. Cholinergic basal forebrain neurons burst with theta during waking and paradoxical sleep. J Neurosci 2005;25:4365-4369. Juxtacellularly identified cells; the paper's Hz values were not reachable (see 'Searched and empty').
+
+[Mathews2004] Mathews TA et al. J Neurosci Methods 2004;140:169-181. Mouse basal extracellular serotonin by zero net flux, 2.8 +/- 1 nM in striatum.
+
+[Ozcete2024] Ozcete OD, Banerjee A, Kaeser PS. Mechanisms of neuromodulatory volume transmission. Mol Psychiatry 2024, PMC11540752. Open-access review; used for the release-site spacing cross-check, the asynaptic-varicosity fractions, the acetylcholine degradation and response-latency statements, and the tonic firing-rate ranges.
+
+[PanLai1995] Pan WH, Lai YJ. Anesthetics decreased the microdialysis extraction fraction of norepinephrine but not dopamine in the medial prefrontal cortex. Synapse 1995;21:85-92, PMID:8525466. Conscious rat medial prefrontal cortex by ZERO NET FLUX: noradrenaline 1.59 +/- 0.37 nM at 51 +/- 8% in vivo recovery, dopamine 2.38 +/- 0.70 nM at 41 +/- 6%. Added by P6.2; the source of `monoamine_transporters.BASAL_NORADRENALINE`, and the only measured DOPAMINE concentration in this codebase from a region other than the striatum.
+
+[Park2012] Park J, Takmakov P, Wightman RM (as cited by P5.8). Noradrenaline clearance half-life 1.36 +/- 0.07 s in rat ventral BNST by in vivo voltammetry, which fixes Vmax/Km and nothing else.
+
+[Sarter2009] Sarter M, Parikh V, Howe WM. Phasic acetylcholine release and the volume transmission hypothesis: time to move on. Nat Rev Neurosci 2009;10:383-390, PMC2699581. Source of the acetylcholinesterase turnover figure ('one molecule of AChE can hydrolyse 5,000 molecules of ACh per second') and of the unresolved status of the cortical cholinergic synaptic-contact fraction.
+
+[Takahashi2006] Takahashi K, Lin JS, Sakai K. Neuronal activity of histaminergic tuberomammillary neurons during wake-sleep states in the mouse. J Neurosci 2006;26:10292-10298. Identified histamine neurons in non-anaesthetized head-restrained MICE: 'slow (<10 Hz) tonic, repetitive, irregular firing' in waking, silent in slow-wave and paradoxical sleep.
+
+[Vinson1997] Vinson PN, Justice JB Jr. Effect of neostigmine on concentration and extraction fraction of acetylcholine using quantitative microdialysis. J Neurosci Methods 1997;73:61-67, PMID:9130679. Rat STRIATUM, no-net-flux quantitative microdialysis: 'The control ACh concentration was determined to be 18.4 +/- 11.8 nM (n = 10; mean +/- S.E.M.)' with no cholinesterase inhibitor in the perfusate, rising linearly to 581 +/- 109 nM under 300 nM neostigmine. Added by P6.2; the source of `ACETYLCHOLINE_BASAL`.
+
+
+========================================================================
+
+Ported scenario: dopamine (dopamine)
+========================================================================
+P5.8's transporter-fed D2 scenario, with the transporter's single
+        pool replaced by a two-source projection field. It is the port that
+        exercises the OTHER generalization: one region fed by two nuclei
+        (VTA and SNc), where the serotonin port exercises one nucleus feeding
+        several regions.
+
+        P6.3 closes its loop. P6.1 left the D2 AUTORECEPTOR on the VTA and
+        SNc nodes out on purpose, recording that "it is real, and adding it
+        would have closed the dopamine loop, but it would also have added
+        anatomy and a coupling gain the hand-built scenario does not have,
+        to a port whose job is regression". P6.3's brief asks for it by
+        name, so D2 becomes one receptor type in THREE regions: the
+        caudoputamen, where it is the postsynaptic receptor on the
+        indirect-pathway spiny neuron, and the two midbrain nuclei, where it
+        is the somatodendritic autoreceptor on the dopamine neuron itself.
+
+        The autoreceptor's gain is NOT a new number: it is
+        `scenarios.d2_coupling()`'s own -3.0, reused unchanged. That follows
+        the rule `serotonin.HT1A_MECHANISM_GAIN` already states for the
+        5-HT1A autoreceptor and heteroreceptor -- "the same Gi-coupled
+        receptor reducing the drive of the cell that carries it, and no data
+        in reach distinguishes its per-receptor efficacy" between the two
+        cells -- and it stays ILLUSTRATIVE for exactly the reason
+        `d2_coupling` records at length. What the reuse buys is that
+        closing the loop introduces no number at all: the anatomy is the
+        derived density map's, the receptor is P2.2's calibrated site, and
+        the gain is the one already in the file.
+
+        The uptake blockers travel with the clearance object, so cocaine,
+        methylphenidate, amphetamine and atomoxetine act here exactly as they
+        do in P5.8, and haloperidol competes at the D2 site with 5.0 nM of
+        endogenous dopamine, as it does there. What is new is that the
+        dopamine is now released at a rate proportional to a midbrain node's
+        firing, so silencing that node lowers it -- and now that the
+        autoreceptor is in place, lowering it feeds back onto the firing.
+
+Source nuclei (CCF -> circuit node, rest rate 0.50):
+  SNc   SNc    -> SNc_DA             added by the port
+  VTA   VTA    -> VTA_DA             added by the port
+
+Target regions and their drug-free concentration:
+  CP     (Caudoputamen (the scenario's Striatum_D2_MSN), and the REFERENCE region: [Bosse2011] measured 5.0 nM here)  density 0.03859 (1x reference, connectome:knox2019)  basal 5 nM
+  VTA    (Ventral tegmental area, the D2 autoreceptor's own pool)  density 0.03859 (1x reference, illustrative-somatodendritic)  basal 5 nM
+  SNc    (Substantia nigra pars compacta, likewise)  density 0.03859 (1x reference, illustrative-somatodendritic)  basal 5 nM
+
+Receptors, per region:
+  D2           CP     -> Striatum_D2_MSN-3.000
+  D2           VTA    -> VTA_DA-3.000
+  D2           SNc    -> SNc_DA-3.000
+
+Standing drive folded into baselines by the tonic compensation:
+  SNc_DA             -2.1334
+  Striatum_D2_MSN    -2.1334
+  VTA_DA             -2.1334
+
+========================================================================
+
+Ported scenario: serotonin (serotonin)
+========================================================================
+P6.3: the caudoputamen pool is the reference region and carries
+        [Mathews2004]'s 2.8 nM. The cortical concentration is then a
+        PREDICTION of the derived density map, and the same paper measured
+        it in the same mice: 9.97 nM predicted against 1.4 nM measured. The
+        DENSITY ratio is 3.42 against a measured 2.0-fold the other way, i.e.
+        6.8-fold out and in the wrong direction, and the concentration is a
+        little above 3.42 x 2.8 because Michaelis-Menten clearance is convex.
+        That failure is reported by
+        `projection_density.validation_report()` rather than tuned away, and
+        its leading suspect is that a Knox et al. 2019 row is a nucleus's
+        WHOLE projection rather than its serotonergic subtype's: the dorsal
+        raphe row alone predicts a striatum:cortex ratio of 4.3 against a
+        measured 2.0, and it is the median raphe row that inverts it.
+
+        The port that closes P5.1's open loop. 5-HT1A becomes ONE receptor
+        type in THREE regions with three independent occupancies: the two
+        raphe nuclei, where it is the somatodendritic autoreceptor, and the
+        cortex, where it is the postsynaptic heteroreceptor. The hand-built
+        scenario gave both roles a single shared occupancy state, because a
+        `ReceptorSystem` has exactly one. The median raphe node is added by
+        the port because the brief names MRN and a projection needs its
+        source to be a node; it carries the same autoreceptor and no other
+        receptor, and it is why an 8-OH-DPAT effect on the cortical field
+        here is smaller than it would be with a single source.
+
+Source nuclei (CCF -> circuit node, rest rate 0.50):
+  CS    CS     -> MRN_5HT            added by the port
+  DR    DR     -> DRN_5HT            already in the hand-built network
+
+Target regions and their drug-free concentration:
+  DR     (Dorsal nucleus raphe)  density 0.0007305 (1x reference, illustrative-somatodendritic)  basal 2.8 nM
+  CS     (Superior central nucleus raphe (median raphe))  density 0.0007305 (1x reference, illustrative-somatodendritic)  basal 2.8 nM
+  PFC    (Prelimbic cortex (the scenario's PFC_Pyramidal))  density 0.002498 (3.419x reference, connectome:knox2019)  basal 9.971 nM
+  CP     (Caudoputamen: the REFERENCE region, where [Mathews2004] measured 2.8 nM by zero net flux. No node and no receptor)  density 0.0007305 (1x reference, connectome:knox2019)  basal 2.8 nM
+
+Receptors, per region:
+  5HT1A        DR     -> DRN_5HT-1.000
+  5HT1A        CS     -> MRN_5HT-1.000
+  5HT1A        PFC    -> PFC_Pyramidal-1.000
+  5HT2A        PFC    -> PFC_Pyramidal+1.000
+
+Standing drive folded into baselines by the tonic compensation:
+  DRN_5HT            -0.2435
+  MRN_5HT            -0.2435
+  PFC_Pyramidal      -0.4717
+
+========================================================================
+
+Ported scenario: noradrenaline (noradrenaline)
+========================================================================
+The port `noradrenaline.test_the_autoreceptor_is_an_open_loop_until_
+        phase_6` was written in anticipation of. That test asserts, of the
+        HAND-BUILT scenario, that clonidine moves the LC node while cortical
+        noradrenaline, cortical occupancy and cortical firing do not, and it
+        gives the structural reason: every ligand's concentration is driven
+        by a PK model whose right-hand side is a function of its own state
+        only. Here the noradrenaline concentration is driven by a projection
+        system whose right-hand side reads `LC_NA`'s rate, so the reason no
+        longer holds and the second half moves. Both statements are true, of
+        two different objects, and both are tested.
+
+        Noradrenaline's field was in FOLD-OF-BASAL units in P6.1, because
+        P5.8 searched for a rodent basal extracellular noradrenaline
+        concentration and found none. P6.2 found it -- [PanLai1995],
+        1.59 +/- 0.37 nM by zero net flux in the medial prefrontal cortex of
+        conscious rats -- so the field is in nM here and the alpha2
+        autoreceptor at the LC carries 5.6% tonic occupancy rather than the
+        3.6% the unit scale implied.
+
+Source nuclei (CCF -> circuit node, rest rate 0.50):
+  LC    LC     -> LC_NA              already in the hand-built network
+
+Target regions and their drug-free concentration:
+  LC     (Locus ceruleus)  density 1.291e-05 (1x reference, illustrative-somatodendritic)  basal 1.59 nM
+  PFC    (Prelimbic/infralimbic cortex (the scenario's PFC_Pyramidal))  density 1.291e-05 (1x reference, connectome:knox2019)  basal 1.59 nM
+
+Receptors, per region:
+  alpha1       PFC    -> PFC_Pyramidal+0.500
+  alpha2       LC     -> LC_NA-1.000
+  beta         PFC    -> PFC_Pyramidal+0.500
+
+Standing drive folded into baselines by the tonic compensation:
+  LC_NA              -0.0556
+  PFC_Pyramidal      +0.0005
+
+========================================================================
+
+Ported scenario: acetylcholine (acetylcholine)
+========================================================================
+Three source nuclei into one field, which is what the brief's
+        "basal forebrain, PPT/LDT" grouping is. The M2 autoreceptor is
+        placed in all three, which is what makes the loop closable; the
+        PPT and LDT nodes are added by the port for the same reason the
+        median raphe is added to the serotonin one.
+
+        P6.3 makes the striatal caveat below LOAD-BEARING rather than
+        marginal, and that is worth saying plainly. The caudoputamen is now
+        the reference region, so [Vinson1997]'s 18.4 nM sets the absolute
+        scale of the whole field, and the model attributes striatal
+        acetylcholine entirely to the three projection nuclei when most of
+        it is interneuronal. If interneurons supply the bulk of it, the
+        derived release scale is too high by that factor and every region's
+        predicted concentration is too high with it. Every fold-change this
+        port reports is invariant to the error, because it multiplies all
+        regions alike, and a test asserts that invariance.
+
+        Acetylcholine's field is still the weakest of the five. Its basal
+        concentration is a measurement since P6.2 ([Vinson1997], 18.4 nM by
+        no-net-flux microdialysis), but in RAT STRIATUM, where extracellular
+        acetylcholine comes from tonically active interneurons rather than
+        from the three projection nuclei this port is built on; and its
+        clearance rate constant is still illustrative. So the field has an
+        absolute scale and its DYNAMICS are illustrative. A test asserts that
+        no reported conclusion moves when the illustrative clearance rate is
+        swept over two orders of magnitude, and `endogenous_tone.py` reports
+        every acetylcholine number at [DeBundel2008]'s 4.6-fold lower value
+        as well.
+
+Source nuclei (CCF -> circuit node, rest rate 0.50):
+  LDT   LDT    -> LDT_Cholinergic    added by the port
+  NDB   NDB    -> BF_Cholinergic     already in the hand-built network
+  PPN   PPN    -> PPN_Cholinergic    added by the port
+
+Target regions and their drug-free concentration:
+  NDB    (Diagonal band nucleus (basal forebrain))  density 0.01381 (1x reference, illustrative-somatodendritic)  basal 18.4 nM
+  PPN    (Pedunculopontine nucleus)  density 0.01381 (1x reference, illustrative-somatodendritic)  basal 18.4 nM
+  LDT    (Laterodorsal tegmental nucleus)  density 0.01381 (1x reference, illustrative-somatodendritic)  basal 18.4 nM
+  PFC    (Prelimbic cortex (the scenario's PFC_Pyramidal))  density 0.007554 (0.5469x reference, connectome:knox2019)  basal 10.06 nM
+  CP     (Caudoputamen: the REFERENCE region, where [Vinson1997] measured 18.4 nM by no-net-flux microdialysis. No node and no receptor, and see the notes for what it costs)  density 0.01381 (1x reference, connectome:knox2019)  basal 18.4 nM
+
+Receptors, per region:
+  alpha4beta2  PFC    -> PFC_Pyramidal+0.333
+  alpha7       PFC    -> PFC_Pyramidal+0.333
+  M1           PFC    -> PFC_Pyramidal+0.333
+  M2           NDB    -> BF_Cholinergic-1.000
+  M2           PPN    -> PPN_Cholinergic-1.000
+  M2           LDT    -> LDT_Cholinergic-1.000
+
+Standing drive folded into baselines by the tonic compensation:
+  BF_Cholinergic     -0.0046
+  LDT_Cholinergic    -0.0046
+  PFC_Pyramidal      +0.0021
+  PPN_Cholinergic    -0.0046
+
+========================================================================
+
+Ported scenario: histamine (histamine)
+========================================================================
+The port with NO closed loop, and the reason is worth naming rather
+        than working around: the histamine autoreceptor is H3, and P5.6 did
+        not build an H3 receptor. So the tuberomammillary node carries no
+        receptor, nothing can change its firing, and the histamine field is
+        constant in every run here. What the port does demonstrate is the
+        other half of a projection system, the one P5.8 first showed for
+        dopamine: there is now tonic histamine at the cortical H1 receptor,
+        so mepyramine given alone is no longer inert. P5.6 had to write that
+        it was.
+
+        P6.3 shrinks that tonic histamine 489-fold, and it is the largest
+        single number this task moves. [Itoh1991]'s 7.8 nM was measured in
+        the MEDIAL HYPOTHALAMUS, so that is the reference region; the
+        derived map makes the tuberomammillary projection into the prelimbic
+        cortex 489 times thinner than into the hypothalamus around it, hence
+        0.016 nM of cortical histamine. P6.1's uniform map put 7.8 nM in
+        both places, which was never a claim about the cortex. This is one,
+        and nothing checks it: no cortical extracellular histamine
+        measurement was found, so what the port now says about mepyramine
+        rests entirely on a tracer ratio. `summary()` reports the mepyramine
+        effect under both maps side by side rather than replacing one number
+        with the other.
+
+Source nuclei (CCF -> circuit node, rest rate 0.50):
+  TM    TM     -> TMN_HA             already in the hand-built network
+
+Target regions and their drug-free concentration:
+  TM     (Tuberomammillary nucleus)  density 0.06207 (1x reference, illustrative-somatodendritic)  basal 7.8 nM
+  PFC    (Prelimbic cortex (the scenario's PFC_Pyramidal))  density 0.000127 (0.002045x reference, connectome:knox2019)  basal 0.01595 nM
+  MEZ    (Medial hypothalamic zone minus the tuberomammillary nucleus itself: the REFERENCE region, where [Itoh1991] put its probe. No node and no receptor)  density 0.06207 (1x reference, connectome:knox2019)  basal 7.8 nM
+
+Receptors, per region:
+  H1           PFC    -> PFC_Pyramidal+1.000
+
+Standing drive folded into baselines by the tonic compensation:
+  PFC_Pyramidal      +0.0000
+
+========================================================================
+
+Ported scenarios (P6.1, re-run at P6.2's endogenous tone)
+========================================================================
+
+The autoreceptor loop, closed: change from the drug-free run at the
+end of a 30 min run. All four columns move only if the loop is
+closed; the hand-built scenario moves the first and nothing else.
+
+port           drug           source r   field fold    occupancy  terminal r  basal scale
+serotonin      8-OH-DPAT       -0.4043      -0.8174    -5.23e-01     -0.1844  measured
+noradrenaline  clonidine       -0.2181      -0.4362    -4.48e-05     -0.0001  measured
+acetylcholine  scopolamine     +0.0044      +0.0089    +4.56e-05     -0.0001  measured
+
+In P6.1 the noradrenaline and acetylcholine fields sat at a unit scale
+of 1.0 nM, so the loop was closed in the concentration and invisible at
+the receptor. P6.2 supplies both measurements, so every row above is a
+measured scale; `endogenous_tone.py` reports how far each one moved.
+
+An antagonist given ALONE is no longer inert
+port           antagonist       terminal r  basal scale
+dopamine       haloperidol        -0.20004  measured
+serotonin      WAY-100635         +0.30539  measured
+noradrenaline  yohimbine          +0.00003  measured
+acetylcholine  scopolamine        -0.00007  measured
+histamine      mepyramine         -0.00000  measured

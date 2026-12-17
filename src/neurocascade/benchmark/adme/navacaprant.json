@@ -1,0 +1,475 @@
+{
+ "chembl_query_id": "CHEMBL4592045",
+ "chembl_release": "ChEMBL_37 (2026-05-01)",
+ "excluded": {},
+ "field_coverage": {
+  "brain_fu_or_kp_uu": false,
+  "clint": true,
+  "oral_bioavailability": true,
+  "permeability": true,
+  "plasma_fu": true,
+  "rodent_in_vivo_cl": true,
+  "rodent_in_vivo_vss": true
+ },
+ "fields": {
+  "clint": {
+   "measurements": [
+    {
+     "assay_chembl_id": "CHEMBL4424307",
+     "description": "Intrinsic clearance in dog hepatocytes at 1 uM after 30 mins by LC-MS/MS analysis",
+     "matrix": "hepatocytes",
+     "ref": "CHEMBL4422661",
+     "relation": "=",
+     "species": "dog",
+     "standard_type": "CL",
+     "units": "mL.min-1.kg-1",
+     "value": 84.7
+    },
+    {
+     "assay_chembl_id": "CHEMBL4424303",
+     "description": "Intrinsic clearance in dog liver microsomes at 1 uM measured up to 90 mins by LC-MS/MS analysis",
+     "matrix": "microsomes",
+     "ref": "CHEMBL4422661",
+     "relation": "=",
+     "species": "dog",
+     "standard_type": "CL",
+     "units": "mL.min-1.kg-1",
+     "value": 55.2
+    },
+    {
+     "assay_chembl_id": "CHEMBL4424304",
+     "description": "Intrinsic clearance in human hepatocytes at 1 uM after 30 mins by LC-MS/MS analysis",
+     "matrix": "hepatocytes",
+     "ref": "CHEMBL4422661",
+     "relation": "=",
+     "species": "human",
+     "standard_type": "CL",
+     "units": "mL.min-1.kg-1",
+     "value": 8.3
+    },
+    {
+     "assay_chembl_id": "CHEMBL4424275",
+     "description": "Intrinsic clearance in human liver microsomes at 1 uM measured up to 90 mins by LC-MS/MS analysis",
+     "matrix": "microsomes",
+     "ref": "CHEMBL4422661",
+     "relation": "=",
+     "species": "human",
+     "standard_type": "CL",
+     "units": "mL.min-1.kg-1",
+     "value": 1.95
+    },
+    {
+     "assay_chembl_id": "CHEMBL4424277",
+     "description": "Intrinsic clearance in mouse liver microsomes at 1 uM measured up to 90 mins by LC-MS/MS analysis",
+     "matrix": "microsomes",
+     "ref": "CHEMBL4422661",
+     "relation": "=",
+     "species": "mouse",
+     "standard_type": "CL",
+     "units": "mL.min-1.kg-1",
+     "value": 49.1
+    },
+    {
+     "assay_chembl_id": "CHEMBL4424305",
+     "description": "Intrinsic clearance in rat hepatocytes at 1 uM after 30 mins by LC-MS/MS analysis",
+     "matrix": "hepatocytes",
+     "ref": "CHEMBL4422661",
+     "relation": "=",
+     "species": "rat",
+     "standard_type": "CL",
+     "units": "mL.min-1.kg-1",
+     "value": 118.0
+    },
+    {
+     "assay_chembl_id": "CHEMBL4424276",
+     "description": "Intrinsic clearance in rat liver microsomes at 1 uM measured up to 90 mins by LC-MS/MS analysis",
+     "matrix": "microsomes",
+     "ref": "CHEMBL4422661",
+     "relation": "=",
+     "species": "rat",
+     "standard_type": "CL",
+     "units": "mL.min-1.kg-1",
+     "value": 17.5
+    }
+   ],
+   "summary": [
+    {
+     "matrix": "hepatocytes",
+     "max": 84.7,
+     "min": 84.7,
+     "n_censored": 0,
+     "n_documents": 1,
+     "n_measurements": 1,
+     "species": "dog",
+     "units": "mL.min-1.kg-1",
+     "value": 84.7
+    },
+    {
+     "matrix": "microsomes",
+     "max": 55.2,
+     "min": 55.2,
+     "n_censored": 0,
+     "n_documents": 1,
+     "n_measurements": 1,
+     "species": "dog",
+     "units": "mL.min-1.kg-1",
+     "value": 55.2
+    },
+    {
+     "matrix": "hepatocytes",
+     "max": 8.3,
+     "min": 8.3,
+     "n_censored": 0,
+     "n_documents": 1,
+     "n_measurements": 1,
+     "species": "human",
+     "units": "mL.min-1.kg-1",
+     "value": 8.3
+    },
+    {
+     "matrix": "microsomes",
+     "max": 1.95,
+     "min": 1.95,
+     "n_censored": 0,
+     "n_documents": 1,
+     "n_measurements": 1,
+     "species": "human",
+     "units": "mL.min-1.kg-1",
+     "value": 1.95
+    },
+    {
+     "matrix": "microsomes",
+     "max": 49.1,
+     "min": 49.1,
+     "n_censored": 0,
+     "n_documents": 1,
+     "n_measurements": 1,
+     "species": "mouse",
+     "units": "mL.min-1.kg-1",
+     "value": 49.1
+    },
+    {
+     "matrix": "hepatocytes",
+     "max": 118.0,
+     "min": 118.0,
+     "n_censored": 0,
+     "n_documents": 1,
+     "n_measurements": 1,
+     "species": "rat",
+     "units": "mL.min-1.kg-1",
+     "value": 118.0
+    },
+    {
+     "matrix": "microsomes",
+     "max": 17.5,
+     "min": 17.5,
+     "n_censored": 0,
+     "n_documents": 1,
+     "n_measurements": 1,
+     "species": "rat",
+     "units": "mL.min-1.kg-1",
+     "value": 17.5
+    }
+   ]
+  },
+  "invivo_cl_preclinical": {
+   "measurements": [
+    {
+     "assay_chembl_id": "CHEMBL4424313",
+     "description": "Clearance in C57B16 mouse at 3 mg/kg, iv by LC-MS/MS analysis",
+     "ref": "CHEMBL4422661",
+     "relation": "=",
+     "species": "mouse",
+     "standard_type": "CL",
+     "units": "mL.min-1.kg-1",
+     "value": 66.5
+    },
+    {
+     "assay_chembl_id": "CHEMBL4424265",
+     "description": "Clearance in Sprague-Dawley rat 1 mg/kg, iv by LC-MS/MS analysis",
+     "ref": "CHEMBL4422661",
+     "relation": "=",
+     "species": "rat",
+     "standard_type": "CL",
+     "units": "mL.min-1.kg-1",
+     "value": 105.0
+    }
+   ],
+   "summary": [
+    {
+     "max": 66.5,
+     "min": 66.5,
+     "n_censored": 0,
+     "n_documents": 1,
+     "n_measurements": 1,
+     "species": "mouse",
+     "units": "mL.min-1.kg-1",
+     "value": 66.5
+    },
+    {
+     "max": 105.0,
+     "min": 105.0,
+     "n_censored": 0,
+     "n_documents": 1,
+     "n_measurements": 1,
+     "species": "rat",
+     "units": "mL.min-1.kg-1",
+     "value": 105.0
+    }
+   ]
+  },
+  "invivo_vss_preclinical": {
+   "measurements": [
+    {
+     "assay_chembl_id": "CHEMBL4424316",
+     "description": "Volume of distribution at steady state in C57B16 mouse at 3 mg/kg, iv by LC-MS/MS analysis",
+     "ref": "CHEMBL4422661",
+     "relation": "=",
+     "species": "mouse",
+     "standard_type": "Vdss",
+     "units": "L.kg-1",
+     "value": 7.72
+    },
+    {
+     "assay_chembl_id": "CHEMBL4424262",
+     "description": "Volume of distribution at steady state in Sprague-Dawley rat at 1 mg/kg, iv by LC-MS/MS analysis",
+     "ref": "CHEMBL4422661",
+     "relation": "=",
+     "species": "rat",
+     "standard_type": "Vdss",
+     "units": "L.kg-1",
+     "value": 13.8
+    }
+   ],
+   "summary": [
+    {
+     "max": 7.72,
+     "min": 7.72,
+     "n_censored": 0,
+     "n_documents": 1,
+     "n_measurements": 1,
+     "species": "mouse",
+     "units": "L.kg-1",
+     "value": 7.72
+    },
+    {
+     "max": 13.8,
+     "min": 13.8,
+     "n_censored": 0,
+     "n_documents": 1,
+     "n_measurements": 1,
+     "species": "rat",
+     "units": "L.kg-1",
+     "value": 13.8
+    }
+   ]
+  },
+  "kp_total": {
+   "measurements": [
+    {
+     "assay_chembl_id": "CHEMBL4424324",
+     "description": "Ratio of drug uptake in Sprague-Dawley rat brain to plasma at 5 mg/kg, po after 1 hr by LC-MS/MS analysis",
+     "ref": "CHEMBL4422661",
+     "relation": "=",
+     "species": "rat",
+     "standard_type": "BPR",
+     "units": null,
+     "value": 2.2
+    }
+   ],
+   "summary": [
+    {
+     "max": 2.2,
+     "min": 2.2,
+     "n_censored": 0,
+     "n_documents": 1,
+     "n_measurements": 1,
+     "species": "rat",
+     "units": null,
+     "value": 2.2
+    }
+   ]
+  },
+  "oral_bioavailability": {
+   "measurements": [
+    {
+     "assay_chembl_id": "CHEMBL4424320",
+     "description": "Oral bioavailability in C57B16 mouse at 10 mg/kg by LC-MS/MS analysis",
+     "ref": "CHEMBL4422661",
+     "relation": "=",
+     "species": "mouse",
+     "standard_type": "F",
+     "units": "fraction",
+     "value": 0.12
+    },
+    {
+     "assay_chembl_id": "CHEMBL4424312",
+     "description": "Oral bioavailability in Sprague-Dawley rat at 5 mg/kg by LC-MS/MS analysis",
+     "ref": "CHEMBL4422661",
+     "relation": "=",
+     "species": "rat",
+     "standard_type": "F",
+     "units": "fraction",
+     "value": 0.302
+    }
+   ],
+   "summary": [
+    {
+     "max": 0.12,
+     "min": 0.12,
+     "n_censored": 0,
+     "n_documents": 1,
+     "n_measurements": 1,
+     "species": "mouse",
+     "units": "fraction",
+     "value": 0.12
+    },
+    {
+     "max": 0.302,
+     "min": 0.302,
+     "n_censored": 0,
+     "n_documents": 1,
+     "n_measurements": 1,
+     "species": "rat",
+     "units": "fraction",
+     "value": 0.302
+    }
+   ]
+  },
+  "permeability": {
+   "measurements": [
+    {
+     "assay_chembl_id": "CHEMBL4424334",
+     "description": "Apparent permeability across apical to basolateral side in MDCK-MDR1 cells at 10 uM after 2 hrs by UPLC/MS analysis",
+     "matrix": "mdck",
+     "ref": "CHEMBL4422661",
+     "relation": "=",
+     "species": "dog",
+     "standard_type": "Papp",
+     "units": "1e-6 cm/s",
+     "value": 7.1
+    },
+    {
+     "assay_chembl_id": "CHEMBL4424267",
+     "description": "Apparent permeability across apical to basolateral side in human Caco2 cells at 10 uM after 2 hrs by UPLC/MS analysis",
+     "matrix": "caco2",
+     "ref": "CHEMBL4422661",
+     "relation": "=",
+     "species": "human",
+     "standard_type": "Papp",
+     "units": "1e-6 cm/s",
+     "value": 20.9
+    }
+   ],
+   "summary": [
+    {
+     "matrix": "mdck",
+     "max": 7.1,
+     "min": 7.1,
+     "n_censored": 0,
+     "n_documents": 1,
+     "n_measurements": 1,
+     "species": "dog",
+     "units": "1e-6 cm/s",
+     "value": 7.1
+    },
+    {
+     "matrix": "caco2",
+     "max": 20.9,
+     "min": 20.9,
+     "n_censored": 0,
+     "n_documents": 1,
+     "n_measurements": 1,
+     "species": "human",
+     "units": "1e-6 cm/s",
+     "value": 20.9
+    }
+   ]
+  },
+  "plasma_fu": {
+   "measurements": [
+    {
+     "assay_chembl_id": "CHEMBL4424338",
+     "description": "Protein binding in dog plasma at 5 mM after 6 hrs by LC-MS analysis",
+     "ppb_percent": 91.5,
+     "ref": "CHEMBL4422661",
+     "relation": "=",
+     "species": "dog",
+     "standard_type": "PPB",
+     "units": null,
+     "value": 0.085
+    },
+    {
+     "assay_chembl_id": "CHEMBL4424336",
+     "description": "Protein binding in human plasma at 5 mM after 6 hrs by LC-MS analysis",
+     "ppb_percent": 93.4,
+     "ref": "CHEMBL4422661",
+     "relation": "=",
+     "species": "human",
+     "standard_type": "PPB",
+     "units": null,
+     "value": 0.066
+    },
+    {
+     "assay_chembl_id": "CHEMBL4424337",
+     "description": "Protein binding in rat plasma at 5 mM after 6 hrs by LC-MS analysis",
+     "ppb_percent": 91.5,
+     "ref": "CHEMBL4422661",
+     "relation": "=",
+     "species": "rat",
+     "standard_type": "PPB",
+     "units": null,
+     "value": 0.085
+    }
+   ],
+   "summary": [
+    {
+     "max": 0.085,
+     "min": 0.085,
+     "n_censored": 0,
+     "n_documents": 1,
+     "n_measurements": 1,
+     "species": "dog",
+     "units": null,
+     "value": 0.085
+    },
+    {
+     "max": 0.066,
+     "min": 0.066,
+     "n_censored": 0,
+     "n_documents": 1,
+     "n_measurements": 1,
+     "species": "human",
+     "units": null,
+     "value": 0.066
+    },
+    {
+     "max": 0.085,
+     "min": 0.085,
+     "n_censored": 0,
+     "n_documents": 1,
+     "n_measurements": 1,
+     "species": "rat",
+     "units": null,
+     "value": 0.085
+    }
+   ]
+  }
+ },
+ "inn": "navacaprant",
+ "references": {
+  "CHEMBL4422661": {
+   "chembl_document_id": "CHEMBL4422661",
+   "journal": "J Med Chem",
+   "pmid": "30707578",
+   "title": "Design and Synthesis of a Novel and Selective Kappa Opioid Receptor (KOR) Antagonist (BTRX-335140).",
+   "year": 2019
+  }
+ },
+ "retrieved": "2026-10-28",
+ "searched": {
+  "chembl_adme_rows_returned": 51
+ },
+ "status": "data",
+ "stratum": "FAIL"
+}

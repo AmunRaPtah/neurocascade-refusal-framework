@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "neurocascade: a refusal-first framework for honest mechanistic prediction"
+abstract: >-
+  A pharmacokinetic-to-striatal-D2-receptor-occupancy mechanistic model that
+  treats refusal as a first-class provenance outcome: it emits a prediction only
+  when every causal layer has a sourced value, and otherwise refuses and names
+  the missing layer. Accompanies the manuscript "A refusal-first framework for
+  honest mechanistic prediction, demonstrated on a pharmacokinetic to striatal
+  D2 receptor occupancy model."
+type: software
+authors:
+  - family-names: Olutogun
+    given-names: Eniola
+license: MIT
+repository-code: "https://github.com/AmunRaPtah/neurocascade-refusal-framework"
+date-released: "2026-12-17"
